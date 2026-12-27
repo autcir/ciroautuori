@@ -8,7 +8,7 @@ I'm Ciro. I design whole products and put them online: database, API, interface 
 
 | Project | What it does | Latest release |
 |---|---|---|
-| [OpenVidia](https://github.com/er0slab/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/er0slab/openvidia/releases/tag/v4.0.0), 25 Dec |
+| [OpenVidia](https://github.com/autcir/openvidia-rs) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/autcir/openvidia-rs/releases/tag/v4.0.0), 25 Dec |
 | [FS25 Mod Manager](https://github.com/autcir/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/autcir/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
 | [ArchLegion](https://github.com/autcir/archlegion) | Sets up Arch Linux for development on a Lenovo Legion | [v1.0.0](https://github.com/autcir/archlegion/releases/tag/v1.0.0), 28 Jul |
 
