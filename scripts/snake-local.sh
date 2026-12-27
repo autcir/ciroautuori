@@ -5,7 +5,7 @@ script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 cache="${XDG_CACHE_HOME:-$HOME/.cache}/autcir-snake"
 unset GH_TOKEN GITHUB_TOKEN INPUT_GITHUB_TOKEN
 renderer_revision=d8f6715049803e982ee5ff501b6b9b7d5deeb09b
-profile_remote=https://github.com/autcir/autcir.git
+profile_remote=https://github.com/autcir/ciroautuori.git
 
 for command in gh git node flock; do
   command -v "$command" >/dev/null || { printf 'Missing command: %s\n' "$command" >&2; exit 1; }
