@@ -16,7 +16,7 @@ I'm Ciro. I design whole products and put them online: database, API, interface 
 
 | Product | What it does | Mostly written in | Commits in 30 days |
 |---|---|---|---|
-| [er0s](https://studiocentos.com/en/er0s) | Customers, documents, mail and deadlines in one place, on your server | Rust, TypeScript | 7,859 |
+| [er0s](https://studiocentos.com/en/er0s) | Customers, documents, mail and deadlines in one place, on your server | Rust, TypeScript | 7,896 |
 | [Kepler](https://kepler.studiocentos.com) | Give each coding agent its own copy of the project; a second model reviews before you do | Rust, TypeScript | 1,270 |
 | [SalernOS](https://salernos.it/?lang=en) | The guide to Salerno: events, places, parking and Luci d'Artista | TypeScript, Rust | 1,397 |
 | [StudioCentOS News](https://news.studiocentos.com/en) | News on artificial intelligence, with the source on every article | TypeScript, Rust | 338 |
@@ -31,7 +31,7 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 
 <img src="./assets/activity.svg" width="100%" alt="Daily commits on my open source and products over the last 30 days">
 
-13,757 commits from 27 Nov to 26 Dec. The commits include those of my agents and the automatic ones.
+13,794 commits from 27 Nov to 26 Dec. The commits include those of my agents and the automatic ones.
 
 ## Latest videos
 
