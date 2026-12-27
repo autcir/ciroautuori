@@ -16,6 +16,8 @@ uses [Semantic Versioning](https://semver.org/) for its tags.
 
 ### Changed
 
+- The repository is now `autcir/ciroautuori`: the security, release and
+  snake addresses point there instead of relying on GitHub's redirect
 - Profile brought up to date: the sites of Kepler and OpenVidia, and the rows of AITG24, BookLab and
   Osservatorio, in the words of the footer the sites share
 - Profile brought up to date: Kepler added as the project being built; Openvidia
@@ -35,7 +37,7 @@ uses [Semantic Versioning](https://semver.org/) for its tags.
   with the `gh` CLI instead of a third-party action
 - Dependabot: grouped updates with a 7-day cooldown
 - `SECURITY.md` lists a working reporting path and the supported versions
-- Release link now points to the `autcir/autcir` repository
+- Release link now points to the `autcir/ciroautuori` repository
 
 ### Removed
 
@@ -54,5 +56,5 @@ uses [Semantic Versioning](https://semver.org/) for its tags.
 - Contribution snake animation, generated locally via Docker
 - `SECURITY.md`, `.editorconfig`, Dependabot, and a release workflow
 
-[Unreleased]: https://github.com/autcir/autcir/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/autcir/autcir/releases/tag/v1.0.0
+[Unreleased]: https://github.com/autcir/ciroautuori/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/autcir/ciroautuori/releases/tag/v1.0.0

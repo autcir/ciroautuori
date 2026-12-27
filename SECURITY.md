@@ -8,7 +8,7 @@ dependencies they use, and anything that must never be committed (credentials).
 
 **Please do not open a public issue with details.**
 
-1. Use [Report a vulnerability](https://github.com/autcir/autcir/security/advisories/new)
+1. Use [Report a vulnerability](https://github.com/autcir/ciroautuori/security/advisories/new)
    (Security tab of this repository). Include what is affected, what an attacker
    could achieve, and how to reproduce it.
 2. If that button is not available, open a public issue that only says you need
