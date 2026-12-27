@@ -1,4 +1,4 @@
-<a href="https://autcir.studiocentos.com"><img src="./assets/banner.svg" width="100%" alt="Ciro Autuori. Full stack developer: Rust below, TypeScript above."></a>
+<a href="https://autcir.studiocentos.com"><img src="./assets/banner.svg" width="100%" alt="Ciro Autuori, AutCir. Full stack developer: Rust below, TypeScript above."></a>
 
 I'm Ciro. I design whole products and put them online: database, API, interface and server. I work with AI agents every day and I show how it goes, mistakes included.
 
@@ -9,8 +9,8 @@ I'm Ciro. I design whole products and put them online: database, API, interface 
 | Project | What it does | Latest release |
 |---|---|---|
 | [OpenVidia](https://github.com/er0slab/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/er0slab/openvidia/releases/tag/v4.0.0), 25 Dec |
-| [FS25 Mod Manager](https://github.com/ciroautuori/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/ciroautuori/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
-| [ArchLegion](https://github.com/ciroautuori/archlegion) | Sets up Arch Linux for development on a Lenovo Legion | [v1.0.0](https://github.com/ciroautuori/archlegion/releases/tag/v1.0.0), 28 Jul |
+| [FS25 Mod Manager](https://github.com/autcir/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/autcir/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
+| [ArchLegion](https://github.com/autcir/archlegion) | Sets up Arch Linux for development on a Lenovo Legion | [v1.0.0](https://github.com/autcir/archlegion/releases/tag/v1.0.0), 28 Jul |
 
 ## Products I build
 
@@ -31,7 +31,7 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 
 <img src="./assets/activity.svg" width="100%" alt="Daily commits on my open source and products over the last 30 days">
 
-13,655 commits from 27 Nov to 26 Dec. The commits include those of my agents and the automatic ones.
+13,757 commits from 27 Nov to 26 Dec. The commits include those of my agents and the automatic ones.
 
 ## Latest videos
 
@@ -42,11 +42,11 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 ## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ciroautuori/ciroautuori/output/github-contribution-grid-snake-dark.svg">
-  <img alt="A snake eating the squares of my GitHub contribution calendar" src="https://raw.githubusercontent.com/ciroautuori/ciroautuori/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/autcir/ciroautuori/output/github-contribution-grid-snake-dark.svg">
+  <img alt="A snake eating the squares of my GitHub contribution calendar" src="https://raw.githubusercontent.com/autcir/ciroautuori/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-[Year by year](https://github.com/ciroautuori/ciroautuori/tree/output/history)
+[Year by year](https://github.com/autcir/ciroautuori/tree/output/history)
 
 ## Where the rest lives
 
