@@ -16,11 +16,11 @@ I'm Ciro. I design whole products and put them online: database, API, interface 
 
 | Product | What it does | Mostly written in | Commits in 30 days |
 |---|---|---|---|
-| [er0s](https://studiocentos.com/en/er0s) | Customers, documents, mail and deadlines in one place, on your server | Rust, TypeScript | 7,987 |
-| [Kepler](https://kepler.studiocentos.com) | Give each coding agent its own copy of the project; a second model reviews before you do | Rust, TypeScript | 1,331 |
-| [SalernOS](https://salernos.it/?lang=en) | The guide to Salerno: events, places, parking and Luci d'Artista | TypeScript, Rust | 1,603 |
+| [er0s](https://studiocentos.com/en/er0s) | Customers, documents, mail and deadlines in one place, on your server | Rust, TypeScript | 8,019 |
+| [Kepler](https://kepler.studiocentos.com) | Give each coding agent its own copy of the project; a second model reviews before you do | Rust, TypeScript | 1,338 |
+| [SalernOS](https://salernos.it/?lang=en) | The guide to Salerno: events, places, parking and Luci d'Artista | TypeScript, Rust | 1,541 |
 | [StudioCentOS News](https://news.studiocentos.com/en) | News on artificial intelligence, with the source on every article | TypeScript, Rust | 338 |
-| [Markettina](https://markettina.studiocentos.com/it) | Offers from partner shops, with price and seller in plain sight | TypeScript, Rust | 50 |
+| [Markettina](https://markettina.studiocentos.com/it) | Offers from partner shops, with price and seller in plain sight | TypeScript, Rust | 40 |
 | [BookLab](https://booklab.studiocentos.com) | From your voice or notes to a book or comic ready to print | TypeScript, JavaScript | 153 |
 | [Frontier Lab](https://frontier.studiocentos.com) | A browser game: from a garage in 1998 to an AI lab | TypeScript, JavaScript | 1,316 |
 | [Rattle](https://rattle.studiocentos.com) | A browser game that teaches you to program by proving things | TypeScript, JavaScript | 13 |
@@ -31,7 +31,7 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 
 <img src="./assets/activity.svg" width="100%" alt="Daily commits on my open source and products over the last 30 days">
 
-14,273 commits from 28 Nov to 27 Dec. The commits include those of my agents and the automatic ones.
+14,240 commits from 29 Nov to 28 Dec. The commits include those of my agents and the automatic ones.
 
 ## Latest videos
 
@@ -52,4 +52,4 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 
 [StudioCentOS](https://github.com/StudioCentOS) holds the products and the company. [er0slab](https://github.com/er0slab) is the workshop where er0s is built.
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 28 December 2026. © 2026 Ciro Autuori</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 29 December 2026. © 2026 Ciro Autuori</sub>
