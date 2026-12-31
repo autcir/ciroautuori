@@ -16,13 +16,13 @@ I'm Ciro. I design whole products and put them online: database, API, interface 
 
 | Product | What it does | Mostly written in | Commits in 30 days |
 |---|---|---|---|
-| [er0s](https://studiocentos.com/en/er0s) | Customers, documents, mail and deadlines in one place, on your server | Rust, TypeScript | 8,069 |
-| [Kepler](https://kepler.studiocentos.com) | Give each coding agent its own copy of the project; a second model reviews before you do | Rust, TypeScript | 1,351 |
-| [SalernOS](https://salernos.it/?lang=en) | The guide to Salerno: events, places, parking and Luci d'Artista | TypeScript, Rust | 1,488 |
-| [StudioCentOS News](https://news.studiocentos.com/en) | News on artificial intelligence, with the source on every article | Rust, TypeScript | 528 |
-| [Markettina](https://markettina.studiocentos.com/it) | Offers from partner shops, with price and seller in plain sight | TypeScript, Rust | 101 |
-| [BookLab](https://booklab.studiocentos.com) | From your voice or notes to a book or comic ready to print | TypeScript, JavaScript | 153 |
-| [Frontier Lab](https://frontier.studiocentos.com) | A browser game: from a garage in 1998 to an AI lab | TypeScript, JavaScript | 1,320 |
+| [er0s](https://studiocentos.com/en/er0s) | Customers, documents, mail and deadlines in one place, on your server | Rust, TypeScript | 7,939 |
+| [Kepler](https://kepler.studiocentos.com) | Give each coding agent its own copy of the project; a second model reviews before you do | Rust, TypeScript | 1,356 |
+| [SalernOS](https://salernos.it/?lang=en) | The guide to Salerno: events, places, parking and Luci d'Artista | TypeScript, Rust | 1,445 |
+| [StudioCentOS News](https://news.studiocentos.com/en) | News on artificial intelligence, with the source on every article | Rust, TypeScript | 529 |
+| [Markettina](https://markettina.studiocentos.com/it) | Offers from partner shops, with price and seller in plain sight | TypeScript, Rust | 228 |
+| [BookLab](https://booklab.studiocentos.com) | From your voice or notes to a book or comic ready to print | TypeScript, JavaScript | 174 |
+| [Frontier Lab](https://frontier.studiocentos.com) | A browser game: from a garage in 1998 to an AI lab | TypeScript, JavaScript | 1,321 |
 | [Rattle](https://rattle.studiocentos.com) | A browser game that teaches you to program by proving things | TypeScript, JavaScript | 13 |
 
 er0s is the big one: one Rust binary with the API, the agents and the memory, PostgreSQL with each company's data kept apart, and a Next.js console. Money, signatures and publishing always stop and ask a person.
@@ -31,7 +31,7 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 
 <img src="./assets/activity.svg" width="100%" alt="Daily commits on my open source and products over the last 30 days">
 
-14,506 commits from 1 Dec to 30 Dec. The commits include those of my agents and the automatic ones.
+14,488 commits from 2 Dec to 31 Dec. The commits include those of my agents and the automatic ones.
 
 ## Latest videos
 
@@ -52,4 +52,4 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 
 [StudioCentOS](https://github.com/StudioCentOS) holds the products and the company. [er0slab](https://github.com/er0slab) is the workshop where er0s is built.
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 31 December 2026. © 2026 Ciro Autuori</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 1 January 2027. © 2026 Ciro Autuori</sub>
